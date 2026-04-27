@@ -112,7 +112,22 @@ Then quantity is validated.
 
 ---
 
-## Output
+## Output Screenshots
+
+![Application Running](https://github.com/VSUBASHRAJ/LASER-DATA-ANALYSIS-PROJECT/blob/main/Output%201%20Screenshot.png)
+
+![Application Running](https://github.com/VSUBASHRAJ/LASER-DATA-ANALYSIS-PROJECT/blob/main/Output%202%20Screenshot.png)
+
+![Application Running](https://github.com/VSUBASHRAJ/LASER-DATA-ANALYSIS-PROJECT/blob/main/Output%203%20Screenshot.png)
+
+![Application Running](https://github.com/VSUBASHRAJ/LASER-DATA-ANALYSIS-PROJECT/blob/main/Output%204%20Screenshot.png)
+
+![Application Running](https://github.com/VSUBASHRAJ/LASER-DATA-ANALYSIS-PROJECT/blob/main/Quantity%20Miss%20Match%20Screenshot.png)
+
+![Application Running](https://github.com/VSUBASHRAJ/LASER-DATA-ANALYSIS-PROJECT/blob/main/Report%20Download.png)
+
+![Application Running](https://github.com/VSUBASHRAJ/LASER-DATA-ANALYSIS-PROJECT/blob/main/Report%20Downloaded%20Excel%20Screenshot.png)
+
 
 ### Final Comparison Table
 
