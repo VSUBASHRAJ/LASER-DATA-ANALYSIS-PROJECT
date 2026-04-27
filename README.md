@@ -128,12 +128,6 @@ Then quantity is validated.
 
 ![Application Running](https://github.com/VSUBASHRAJ/LASER-DATA-ANALYSIS-PROJECT/blob/main/Report%20Downloaded%20Excel%20Screenshot.png)
 
-
-### Final Comparison Table
-
-| Item No | Part Number | MM | Quantity (Client Data) | Quantity (CAD) | Status |
-| ------- | ----------- | -- | ---------------------- | -------------- | ------ |
-
 ---
 
 ### Status Meaning
